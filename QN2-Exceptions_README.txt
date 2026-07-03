@@ -36,7 +36,3 @@ What the Program Shows
 
 The program prints output from exception examples.
 It also shows that finally runs even when a method returns or catches an error.
-
-GitHub Repository Name
-
-QN2-Exceptions
